@@ -1,0 +1,6 @@
+# This file tells Python which packages to install for the backend
+fastapi
+uvicorn
+python-multipart
+aiohttp
+httpx
